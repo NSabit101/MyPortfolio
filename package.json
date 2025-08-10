@@ -3,20 +3,24 @@
   "version": "1.0.0",
   "type": "module",
   "main": "index.js",
-  "author": "Blessing Ajiboye",
+  "author": "Nazmus Sabit",
   "license": "MIT",
   "devDependencies": {
     "@babel/core": "^7.27.1",
     "@babel/preset-env": "^7.27.2",
+    "@testing-library/jest-dom": "^6.6.4",
+    "@testing-library/react": "^16.3.0",
     "babel-loader": "^10.0.0",
     "concurrently": "^9.2.0",
+    "jest": "^30.0.5",
     "nodemon": "^3.1.10"
   },
   "scripts": {
     "dev": "concurrently 'vite' \"nodemon server.js\"",
     "build": "vite build",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "jest --watchAll"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
